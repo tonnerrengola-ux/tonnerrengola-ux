@@ -1,16 +1,43 @@
-## Hi there 👋
+# Salut, moi c'est Tonnerre ! 👋
 
-<!--
-**tonnerrengola-ux/tonnerrengola-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[English Version](#-professional-full-stack-developer--technical-instructor)
 
-Here are some ideas to get you started:
+### 👨‍💻 Développeur Full-Stack & Instructeur Technique
+Basé en République Démocratique du Congo 🇨🇩. Expert en création de solutions numériques multiplateformes et en formation technique.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Compétences Techniques
+
+* **Développement Web :** Création de sites internet professionnels avec **React**, PHP, et SQL.
+* **Développement Mobile :** Création d'applications natives et cross-plateformes (**APK**) avec **React Native** et **Flutter**.
+* **Logiciels PC :** Développement d'applications desktop pour Windows/Mac.
+* **Backend & Automatisation :** Python, Java, et gestion de bases de données complexes.
+* **Infrastructure :** Administration Réseau, Cybersécurité, et Maintenance Mobile (iOS/Huawei).
+
+---
+
+### 🚀 Projets en cours
+- **AuraInvest :** Plateforme d'investissement complète (Web & Mobile).
+- **Formation Pro :** Coaching et création de programmes pédagogiques pour futurs développeurs.
+
+---
+
+### 🌐 Langues
+- **Français :** Maternel / Travail
+- **Espagnol & Coréen :** En apprentissage
+
+---
+
+# 🇬🇧 Professional Full-Stack Developer & Technical Instructor
+
+### 🛠 Technical Skills
+* **Web Development:** Professional websites using **React**, PHP, and SQL.
+* **Mobile Development:** Cross-platform mobile apps (**APK**) with **React Native** & **Flutter**.
+* **Desktop Software:** PC application development.
+* **Core Languages:** Python, Java, SQL.
+
+---
+
+### 📫 Me contacter / Contact Me
+- **Email :** [ngolawinner60@gmail.com]
